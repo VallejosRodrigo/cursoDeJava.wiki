@@ -15,7 +15,7 @@
 ![paso3](https://user-images.githubusercontent.com/111065627/184557919-0e4dbacb-36da-494f-9015-1c39206fb4de.jpg)
 
 
-4) *Previamente debemos tener instalado Git en nuestra computadora*
+4) *Previamente debemos tener instalado Git en nuestra computadora,*
 Elegimos una carpeta o destino local para depositar los respectivos datos. Dentro, hacemos "click" derecho (opciones) y seleccionamos "Git Bash Here"
 
 ![paso4](https://user-images.githubusercontent.com/111065627/184557929-f439b7ac-764a-4ddc-aae4-3656c4b19b3f.jpg)
